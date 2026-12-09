@@ -29,6 +29,13 @@ Inspired by: deb-systemd-helper (dpkg)
 - Study the named open-source counterpart(s) for interface,
   edge-case, and packaging conventions; adopt what fits SigmaOS
   identity and record deliberate divergences in the wiki.
+- Debian counterpart: follow Debian packaging and policy
+  conventions where applicable — maintainer-script ordering
+  (preinst/postinst/prerm/postrm), conffile handling,
+  menu/doc registration, and clean upgrade/downgrade paths.
+- deb-systemd family: honor `policy-rc.d` exit-101
+  semantics, `/var/lib/dpkg/info/*.list` state files, and
+  maintainer-script `deb-systemd-invoke` argv conventions.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
