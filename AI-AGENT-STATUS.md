@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~1188 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 0
-- **Last commit:** Add AI-AGENT-STATUS.md (2026-12-09)
+- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 1
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** deb-systemd-helper, sigmaos-deb-systemd-helper
