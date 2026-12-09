@@ -1,0 +1,14 @@
+[package]
+name = "sigmaos-deb-systemd-helper"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts"
+
+[lib]
+name = "sigmaos_deb_systemd_helper"
+path = "src/lib.rs"
+
+[[bin]]
+name = "deb-systemd-helper"
+path = "src/main.rs"

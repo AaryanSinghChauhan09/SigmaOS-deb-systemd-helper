@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-deb-systemd-helper"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts"
+upstream = []
+
+[contract]
+provides = ["deb-systemd-helper", "sigmaos-deb-systemd-helper"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test; 84/84 differential scenarios vs real deb-systemd-helper"
+next_milestone = "deb-systemd-invoke companion"
