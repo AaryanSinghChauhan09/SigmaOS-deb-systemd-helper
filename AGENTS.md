@@ -21,3 +21,7 @@ cargo fmt --check
   `deb-systemd-helper` (state files, symlinks, diagnostics, exit codes,
   including upstream quirks such as `$1` capture reuse in Alias=/WantedBy=
   handling and deduplicated perl warnings).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-deb-systemd-helper-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
