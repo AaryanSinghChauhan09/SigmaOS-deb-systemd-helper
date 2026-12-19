@@ -1,6 +1,6 @@
 ---
 name: sigmaos-deb-systemd-helper-maintenance
-description: Maintain SigmaOS-deb-systemd-helper (system): deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts
+description: "Maintain SigmaOS-deb-systemd-helper (system): deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts"
 ---
 
 # SigmaOS-deb-systemd-helper Maintenance & Parity Skill
