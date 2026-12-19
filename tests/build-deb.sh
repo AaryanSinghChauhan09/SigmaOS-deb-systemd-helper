@@ -28,6 +28,8 @@ dpkg-deb -x "$DEB" "$WORK/root"
     || { echo "FAIL: sigmaos-deb-systemd-helper binary missing/not executable" >&2; exit 1; }
 [ -f "$WORK/root/usr/share/doc/sigmaos-deb-systemd-helper/copyright" ] \
     || { echo "FAIL: copyright missing" >&2; exit 1; }
+[ -f "$WORK/root/usr/share/doc/sigmaos-deb-systemd-helper/changelog.Debian.gz" ] \
+    || { echo "FAIL: changelog.Debian.gz missing" >&2; exit 1; }
 
 "$WORK/root/usr/bin/sigmaos-deb-systemd-helper" --help >/dev/null \
     || { echo "FAIL: packaged binary --help failed" >&2; exit 1; }
