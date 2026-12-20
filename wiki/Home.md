@@ -1,6 +1,18 @@
-# SigmaOS-deb-systemd-helper
-SigmaOS component. GPL-3.0-or-later. Rolling release.
-No unsafe code. AAA tests. No secrets in code.
+# SigmaOS-deb-systemd-helper Wiki
+
+Welcome to the SigmaOS-deb-systemd-helper documentation.
+
+deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts.
+
+## Pages
+
+- [deb-systemd-helper_Wiki](deb-systemd-helper_Wiki.md)
+
+## Quick links
+
+- [README](../README.md) — quick-start and usage
+- [COMPONENT.toml](../COMPONENT.toml) — SigmaOS component metadata
+- [STATUS.md](../STATUS.md) — component status and agent notes
 
 ## Debian-track readiness
 
