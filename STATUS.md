@@ -63,3 +63,16 @@ SigmaOS ships two base tracks (Arch pacman / Debian trixie apt). Debian-track ob
       image, add it via `iso/debian-live` package lists or `includes.chroot`
       and verify through the `debian-installer-e2e` / `debian-live-build`
       gates rather than the Arch ISO path.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** deb-systemd-invoke companion
+- **Test evidence:** cargo test; 84/84 differential scenarios vs real deb-systemd-helper; tests/build-deb.sh PASS
+- Declared next milestone: deb-systemd-invoke companion
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
