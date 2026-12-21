@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~1188 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(wiki): replace templated Home.md descriptions with real component descriptions (2026-12-20)
+- **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git
-- **Unpushed commits:** 4
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** deb-systemd-helper, sigmaos-deb-systemd-helper
