@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  deb-systemd-helper  sigmaos-deb-systemd-helper
+- Provides:  `deb-systemd-helper`, `sigmaos-deb-systemd-helper`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
