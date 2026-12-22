@@ -6,7 +6,7 @@ deb-systemd-helper-compatible systemd unit enable-state manager for maintainer s
 
 SigmaOS-deb-systemd-helper is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `deb-systemd-helper` `sigmaos-deb-systemd-helper`
+**Provides:** `deb-systemd-helper`, `sigmaos-deb-systemd-helper`
 
 **Depends on:** (none)
 
