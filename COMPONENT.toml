@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
