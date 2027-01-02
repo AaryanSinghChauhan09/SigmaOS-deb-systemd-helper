@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [deb-systemd-helper_Wiki](deb-systemd-helper_Wiki.md) — SigmaOS-deb-systemd-helper Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-deb-systemd-helper — Development Plan
 
 ## Fleet
 
