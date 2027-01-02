@@ -1,6 +1,6 @@
 ## SigmaOS-deb-systemd-helper
 
-- [Home](Home.md) — SigmaOS-deb-systemd-helper Wiki
+- [Home](Home.md)
 - [deb-systemd-helper_Wiki](deb-systemd-helper_Wiki.md) — SigmaOS-deb-systemd-helper Component Wiki
 
 ## Fleet
